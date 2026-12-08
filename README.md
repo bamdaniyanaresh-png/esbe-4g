@@ -85,6 +85,8 @@ See `docs/how-it-works.md` for how the build works.
 
 MIT License. ESBE 3G is Copyright (c) 2020 McbeEringi, also MIT (see `LICENSE-ESBE`).
 The simplex noise in `lib/esbe_noise.h` is by Ashima Arts and Stefan Gustavson (MIT).
-The torch light and the tone mapping mix are Copyright (c) 2026 Naresh.
+The torch light and the tone mapping mix are Copyright (c) 2026 ESBE
+
+⚠️This project is currently being completed by mixing it with Naresh RD shader sources. This is not the final project yet and its copyright holders are the original owners of these shaders.
 
 See `LICENSE`, `LICENSE-ESBE` and `NOTICE.md`.
