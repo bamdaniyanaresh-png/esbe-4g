@@ -1,0 +1,11 @@
+# Pack information. The build tool (naresh.py) reads this file.
+
+[pack]
+name = "Naresh Render Dragon Shader"
+version = [1, 0, 0]
+min_engine_version = [1, 26, 60]
+description = "ESBE 3G ported to RenderDragon, with the torch light and tone mapping mix of Naresh. ESBE 3G by McbeEringi."
+authors = ["Naresh", "McbeEringi (ESBE 3G)"]
+url = ""
+uuid = "e06556d9-c0bd-4550-a5b6-86a370a13fdb"
+module_uuid = "393cb308-f8de-4677-8e98-1a105f8f2103"
