@@ -1,4 +1,4 @@
-# Naresh Render Dragon Shader
+# ESBE Render Dragon Shader
 
 [ESBE 3G](https://github.com/McbeEringi/esbe-3g) (v2.2, by McbeEringi) ported to RenderDragon for Minecraft Bedrock.
 
